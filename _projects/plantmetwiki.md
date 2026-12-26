@@ -33,8 +33,8 @@ I am first author on the PlantMetWiki preprint {% cite delpup2026plantmetwiki %}
 
 {% comment %}
 FIGURE PLACEHOLDER ----------------------------------------------------------
-     Drop one figure here (e.g. the knowledge graph schema). Save it to
-     assets/img/ and uncomment. Also set `img:` in the front matter above.
+Drop one figure here (e.g. the knowledge graph schema). Save it to
+assets/img/ and uncomment. Also set `img:` in the front matter above.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-9 mt-3 mt-md-0">

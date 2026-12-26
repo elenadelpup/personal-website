@@ -7,7 +7,7 @@ subtitle: PhD researcher in Bioinformatics, <a href="https://www.wur.nl/en/resea
 profile:
   align: right
   image: # TODO (Elena): add a profile photo to assets/img/ and name it here,
-         # e.g. `image: prof_pic.jpg`. The demo photo (Einstein) was removed.
+    # e.g. `image: prof_pic.jpg`. The demo photo (Einstein) was removed.
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Bioinformatics Group</p>

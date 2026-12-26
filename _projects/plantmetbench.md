@@ -29,8 +29,8 @@ I am first author on the PlantMetBench preprint {% cite delpup2026plantmetbench 
 
 {% comment %}
 FIGURE PLACEHOLDER ----------------------------------------------------------
-     Drop one figure here (e.g. the benchmark task overview). Save it to
-     assets/img/ and uncomment. Also set `img:` in the front matter above.
+Drop one figure here (e.g. the benchmark task overview). Save it to
+assets/img/ and uncomment. Also set `img:` in the front matter above.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-9 mt-3 mt-md-0">

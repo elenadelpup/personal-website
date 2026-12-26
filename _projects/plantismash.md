@@ -18,7 +18,7 @@ plantiSMASH scans a plant genome and reports candidate biosynthetic gene cluster
 
 ## My contribution
 
-I am first author on the plantiSMASH 2.0 paper {% cite delpup2026plantismash %}, published in the *Journal of Molecular Biology*.
+I am first author on the plantiSMASH 2.0 paper {% cite delpup2026plantismash %}, published in the _Journal of Molecular Biology_.
 
 <!-- TODO: Elena to write 1-3 sentences describing her specific contribution
      (which components she built, what she led). The CV records authorship
@@ -32,9 +32,9 @@ I am first author on the plantiSMASH 2.0 paper {% cite delpup2026plantismash %},
 
 {% comment %}
 FIGURE PLACEHOLDER ----------------------------------------------------------
-     Drop one figure here (e.g. a cluster-detection overview). Save it to
-     assets/img/ and uncomment. Also set `img:` in the front matter above so
-     the projects index shows a thumbnail.
+Drop one figure here (e.g. a cluster-detection overview). Save it to
+assets/img/ and uncomment. Also set `img:` in the front matter above so
+the projects index shows a thumbnail.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-9 mt-3 mt-md-0">

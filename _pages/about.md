@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: PhD researcher in Bioinformatics, <a href="https://www.wur.nl/en/research-results/chair-groups/plant-sciences/bioinformatics.htm">Wageningen University &amp; Research</a>. Currently visiting the Zamboni Lab, ETH Zurich.
 
@@ -14,7 +14,7 @@ profile:
     <p>Wageningen, the Netherlands</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # rendered inline under the bio instead (see below)
 
 announcements:
   enabled: false # includes a list of news items
@@ -28,6 +28,26 @@ latest_posts:
 ---
 
 I'm Elena Del Pup, a computational biologist working on how plants make their specialized metabolites. I build open tools and data resources that connect genomes, multi-omics data and biochemical knowledge, including [plantiSMASH 2.0]({{ '/projects/plantismash/' | relative_url }}), the [PlantMetWiki]({{ '/projects/plantmetwiki/' | relative_url }}) knowledge graph and the [PlantMetBench]({{ '/projects/plantmetbench/' | relative_url }}) benchmark.
+
+<div class="contact-icons contact-icons-inline">{% social_links %}</div>
+<p class="contact-note-inline">{{ site.contact_note }}</p>
+
+<div class="highlights">
+  <h2>Highlights</h2>
+  <ul>
+    <li><strong>Best Student Talk</strong>, Metabolomics Society Conference (2025)</li>
+    <li><strong>4TU.ResearchData FAIR Data Fund</strong> grant (2024)</li>
+    <li><strong>Forbes Italy 100 Under 30</strong> (2024)</li>
+  </ul>
+</div>
+
+## Biography
+
+Elena Del Pup is a fourth-year PhD candidate in Bioinformatics at Wageningen University &amp; Research, supervised by Prof. Marnix Medema and Dr. Justin van der Hooft. She holds an MSc in Plant Sciences from Wageningen, where she specialised in Plant Breeding and Genetic Resources and wrote her thesis on genomic prediction in potato. Before that, she earned a BSc in Agricultural Sciences at the University of Pisa in the Honours programme of the Sant'Anna School of Advanced Studies.
+
+During her MSc, she spent a semester in Sue Rhee's lab at the Carnegie Institution for Science at Stanford University. There she studied how chromatin contacts relate to genes in specialised biosynthetic pathways across plant species, and that project drew her into plant natural product discovery. During her PhD, she visited Nicola Zamboni's lab at ETH Zurich, where she links metabolomics to predicted pathways to prioritise candidates for validation.
+
+Her PhD work builds computational tools for this discovery. She built [plantiSMASH 2.0](https://plantismash.bioinformatics.nl/), which detects biosynthetic gene clusters in plant genomes, and developed [PlantMetWiki](https://plantmetwiki.bioinformatics.nl/), a knowledge graph of plant specialised metabolism covering more than 400 species. She also launched [PlantMetBench](https://doi.org/10.26434/chemrxiv.15011165/v2), an open machine-learning benchmark for enzyme–reaction prediction that is built on that graph.
 
 <div class="landing-projects">
   <h2 class="landing-projects-heading">Projects</h2>

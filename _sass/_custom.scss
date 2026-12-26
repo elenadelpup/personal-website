@@ -178,3 +178,96 @@ html[data-theme="dark"] {
     padding: 6px;
   }
 }
+
+/* -----------------------------------------------------------------------------
+ * 7. CV page
+ *
+ * The date/location column is a fixed 2/12 (col-md-2), so long locations such as
+ * "Wageningen, the Netherlands" overflow into the text beside them. Widen it and
+ * let the text wrap instead of overlapping.
+ * -------------------------------------------------------------------------- */
+
+.cv {
+  .date-column {
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  .location {
+    margin: 0.35rem 0 0 0;
+    font-size: 0.8rem;
+    line-height: 1.25;
+    white-space: normal;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  .cv-score {
+    color: var(--global-text-color-light);
+  }
+}
+
+@media (min-width: 768px) {
+  .cv .row > .date-column {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+
+  .cv .row > .col-md-10 {
+    flex: 0 0 80%;
+    max-width: 80%;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * 8. Homepage highlights and inline contact icons
+ * -------------------------------------------------------------------------- */
+
+.contact-icons-inline {
+  margin: 1.25rem 0 0.25rem 0;
+  font-size: 1.6rem;
+
+  a {
+    color: var(--global-text-color);
+    padding-right: 0.5rem;
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+.contact-note-inline {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}
+
+.highlights {
+  margin-top: 1.75rem;
+
+  h2 {
+    font-weight: 500;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+
+  li {
+    margin-bottom: 0.2rem;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * 9. Consistent heading capitalisation
+ *
+ * The about layout hard-codes a lower-case "selected publications" heading,
+ * which sits oddly next to Highlights / Biography / Projects. Capitalise it
+ * here rather than copying the whole layout for one word.
+ * -------------------------------------------------------------------------- */
+
+h2:has(> a[href$="/publications/"]) {
+  text-transform: capitalize;
+}

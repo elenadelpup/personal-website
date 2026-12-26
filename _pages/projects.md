@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Open tools and data resources for plant specialized metabolism.
 nav: true

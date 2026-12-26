@@ -1,189 +1,223 @@
+# ---------------------------------------------------------------------------
+# Built from the Overleaf CV (CV_DelPup), read-only.
+# Deliberately omitted, because the repo and site are public:
+#   - phone number
+#   - home/street address, postal code
+#   - date of birth
+#   - referees and their contact details (the References section is removed)
+#   - "Other paper Marnix shared with me" (a private note in the CV)
+# ---------------------------------------------------------------------------
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Elena Del Pup
+  label: PhD Researcher in Bioinformatics
+  email: elenadelpup@gmail.com
+  location: Wageningen, the Netherlands
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: >-
+    Computational biologist working on how plants make their specialized metabolites,
+    building open tools and data resources that connect genomes, multi-omics data and
+    biochemical knowledge.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: elenadelpup
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: elena-del-pup-840805164
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Wageningen University & Research
+        location: Wageningen, the Netherlands
+        url: https://www.wur.nl/en/research-results/chair-groups/plant-sciences/bioinformatics.htm
+        area: Bioinformatics
+        studyType: PhD candidate
+        start_date: 2023-09
+        end_date: 2027-08
         highlights:
-          - Description 1.
-          - Description 2.
+          - Bioinformatics Group, Medema Lab & van der Hooft Lab.
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+      - institution: Scuola di Politiche
+        location: Rome, Italy
+        url: https://scuoladipolitiche.eu/portfolio/elena-del-pup/
+        area: Greennovation Track
+        studyType: Policy Masterclass
+        start_date: 2023-09
+        end_date: 2024-05
+
+      - institution: Carnegie Institution for Science / Stanford University
+        location: Stanford, United States
+        area: Plant Biology, Sue Rhee Lab
+        studyType: Visiting Student
+        start_date: 2022-07
+        end_date: 2023-01
+
+      - institution: Wageningen University & Research
+        location: Wageningen, the Netherlands
+        area: Plant Sciences, major in Plant Breeding and Genetic Resources
+        studyType: MSc
+        start_date: 2020
+        end_date: 2023
+        score: "GPA 4/4, graduated cum laude"
+
+      - institution: University of Pisa & Sant'Anna School of Advanced Studies
+        location: Pisa, Italy
+        area: Agricultural Sciences, Honours Student in Plant Biotechnologies
+        studyType: BSc
+        start_date: 2017
+        end_date: 2020
+        score: "110/110 cum laude"
+
+    Research Experience:
+      - company: Haas Business School, UC Berkeley
+        position: Visiting Student
+        location: Berkeley, United States
+        start_date: 2022-09
+        end_date: 2023-01
+        summary: Case study research on socially responsible licensing. Coursework in Financial Statement Modelling.
+
+      - company: Wageningen University & Research
+        position: Research Assistant
+        location: Wageningen, the Netherlands
+        start_date: 2021-05
+        end_date: 2023-08
+        summary: Contributed to the Horizon 2020 project INVITE (Innovations in Plant Variety Testing). MSc thesis with the Plant Breeding and Statistics groups.
+
+      - company: National Agricultural Council (CREA)
+        position: Research Intern
+        location: Rome, Italy
+        start_date: 2019-10
+        end_date: 2019-11
+        summary: Developed sustainability indicators for diversified cereal farming systems; presented results to the Italian Ministry of Agriculture.
+
+      - company: Khalifa University, BioRobotics Lab
+        position: Visiting Student
+        location: Abu Dhabi, United Arab Emirates
+        start_date: 2019-09
+        end_date: 2019-10
+        summary: Designed a microfluidic bioreactor chamber to study plant-root microbiome interactions.
+
+      - company: Institute of Applied Genomics (IGA)
+        position: Research Intern
+        location: Udine, Italy
+        start_date: 2016-05
+        end_date: 2016-06
+        summary: Studied grapevine 3D chromatin conformation (Hi-C). Presented results at the Russian State Agrarian University, Moscow (2018).
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
+      - company: EWOR
+        position: Venture Partner
         location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+        start_date: 2024-06
+        summary: Supports innovators in building impactful tech companies through the EWOR Fellowship network.
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+      - company: StartLife AgriFood Accelerator
+        position: Liaison Officer
+        location: Wageningen, the Netherlands
+        start_date: 2021-10
+        end_date: 2022-02
+        summary: Sourced deals and organised networking events for corporates and investors (Unilever, Givaudan, Rabobank).
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+      - company: European Circular Bioeconomy Fund
+        position: Junior VC Analyst
+        location: Bonn, Germany
+        start_date: 2021-07
+        end_date: 2021-10
+        summary: Conducted venture capital due diligence and market analysis on agbiotech and foodtech startups.
 
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+      - company: Food and Agriculture Organization of the United Nations (FAO)
+        position: UN Trainee
+        location: Rome, Italy
+        start_date: 2020-03
+        end_date: 2020-08
+        summary: Researched genomic data sovereignty and co-organised a policy webinar that resulted in a white paper.
 
     Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - title: Best Student Talk, Metabolomics Society Conference
+        date: 2025
+        awarder: Metabolomics Society
+        summary: Awarded in Prague.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - title: Forbes Italy 100 Under 30
+        date: 2024
+        awarder: Forbes Italy
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - title: NOVA 111 Student List, Healthcare & Biosciences
+        date: 2023
+        awarder: NOVA
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+      - title: Merit Recognition, Comune di Pordenone
+        date: 2022
+        awarder: Comune di Pordenone
+        url: https://www.comune.pordenone.it/it/comune/comunicazione/comune-informa/stampa/area-stampa/pergamena-alla-giovane-ricercatrice-elena-del-pup
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+      - title: Other awards and fellowships
+        summary: >-
+          Clinton Global Initiative University Fellow (2022); SeedWorld 20 Most Inspiring Gen Z
+          in the EU Seed Sector (2022); EBRC Industry & Policy Mentee (2023); Dutch2USA (2022);
+          Erasmus+ Internship (2022); Women in Food and Agriculture Mentee (2022); ISSNAF Fellow
+          (2021); Mentors4U Mentee (2019); LeadTheFuture Mentee (2019); Rotary Club Pordenone
+          "Win A Tutor" prize, 2nd place (2017).
+
+      - title: Travel awards
+        summary: >-
+          ELIXIR travel award (2026); University Funds Wageningen Travel Award (2026);
+          Experimental School of Plant Sciences Travel Award (2026); Metabolomics Society
+          Conference, Prague (2025); KNCV Royal Netherlands Chemical Society travel award (2025).
+
+      - title: 4TU.ResearchData FAIR Data Fund
+        date: 2024
+        awarder: 4TU.ResearchData
+        url: https://community.data.4tu.nl/2025/11/04/fair-data-fund-use-case-catalyzing-plant-natural-product-discovery-with-a-community-driven-knowledge-base/
+        summary: "Grant: Catalyzing plant natural product discovery with a community-driven knowledge base."
+
+    Service:
+      - company: The Good Scientists
+        position: Founder
+        location: Wageningen, the Netherlands
+        start_date: 2022-01
+        summary: >-
+          An AI-powered platform connecting scientists with social impact projects globally.
+          Supported by StartHub, the Clinton Foundation, Humanity Hub and EuroHPC.
+
+      - company: Nucleate Netherlands
+        position: Co-Founder & Co-Lead
+        start_date: 2022-11
+        summary: Student-led initiative enabling the formation of pioneering biotech companies across the Netherlands.
+
+      - company: Knowledge Graph Symposium
+        position: Organiser
+
+      - company: Peer review
+        position: Reviewer
+        summary: ELIXIR FAIR-Enabling Resources (FER) 2026; Plants People Planet Special Issue, New Phytologist.
+
+      - company: Other volunteering
+        position: Various roles
+        summary: >-
+          GeneSprout Initiative Board Member (2020-2024); United Italian Societies (2023-);
+          LeadTheFuture (2022-); iGEM Plant Engineering Committee (2022); GYBN (2020-2021);
+          Co-Founder of Bio[Tecno]Logico (2020); JEBE Junior Analyst (2017-2020);
+          Italian Civil Protection Team Leader (2017).
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Programming & computing
+        icon: fa-solid fa-code
+        keywords: "Python, R/RStudio, STATA, Bash, Linux/Unix, Slurm, TensorFlow, Git (GitHub/GitLab)"
+
+      - name: Other tools
+        icon: fa-solid fa-toolbox
+        keywords: "QGIS, AutoCAD, HTML, LaTeX, Illustrator"
 
     Languages:
-      - name: German
-        summary: "Native speaker"
-
+      - name: Italian
+        summary: "Mother tongue"
       - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+        summary: "C1 (IELTS 8.0)"
+      - name: Spanish
+        summary: "B2"
+      - name: French
+        summary: "B2"
+      - name: Dutch
+        summary: "A2"
+      - name: German
+        summary: "A1"

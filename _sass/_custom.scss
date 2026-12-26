@@ -1,0 +1,180 @@
+/*******************************************************************************
+ * Site-specific overrides for elenadelpup.com
+ *
+ * Loaded last from assets/css/main.scss, so these rules win over the
+ * gem-owned partials without replacing any of them. Keep this file limited to
+ * the variables and rules we actually want to change.
+ ******************************************************************************/
+
+/* -----------------------------------------------------------------------------
+ * 1. Accent colour
+ *
+ * The theme routes every accent through --global-theme-color / --global-hover-color,
+ * including the publication badges and bibliography buttons, so overriding the
+ * tokens is enough. Light mode uses a dark green; dark mode a lighter green so it
+ * keeps adequate contrast against the dark background.
+ * -------------------------------------------------------------------------- */
+
+:root {
+  --global-theme-color: #2f6b4f;
+  --global-hover-color: #2f6b4f;
+  /* inline code background, normally tinted with the old magenta */
+  --global-code-bg-color: rgba(47, 107, 79, 0.05);
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #6fbf93;
+  --global-hover-color: #6fbf93;
+}
+
+/* -----------------------------------------------------------------------------
+ * 2. Typography: regular body text, medium headings
+ * -------------------------------------------------------------------------- */
+
+body {
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.post-title,
+.card-title {
+  font-weight: 500;
+}
+
+/* -----------------------------------------------------------------------------
+ * 3. Profile block
+ *
+ * The address under the photo is monospace by default; use the body font.
+ * The photo gets slightly rounded corners rather than the theme's default.
+ * -------------------------------------------------------------------------- */
+
+.profile {
+  .more-info {
+    font-family: inherit;
+  }
+
+  img {
+    border-radius: 8px;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * 4. Project cards
+ *
+ * Three cards on one row on desktop, stacking on smaller screens, with a fixed
+ * image area at the top of each card so the row stays even.
+ * -------------------------------------------------------------------------- */
+
+.projects {
+  .card {
+    height: 100%;
+  }
+
+  .card-img-top,
+  .project-thumbnail {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    object-position: center;
+    padding: 0.75rem;
+    background-color: var(--global-card-bg-color);
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * 5. Landing page project list
+ *
+ * The homepage shows the three projects stacked one after another: logo on the
+ * left, title and description on the right, collapsing to a single column on
+ * narrow screens.
+ * -------------------------------------------------------------------------- */
+
+.landing-projects {
+  margin-top: 2.5rem;
+
+  .landing-projects-heading {
+    font-weight: 500;
+    margin-bottom: 1rem;
+  }
+
+  .landing-project {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 10px;
+    background-color: var(--global-card-bg-color);
+    color: inherit;
+    text-decoration: none;
+    transition:
+      border-color 0.2s ease,
+      transform 0.2s ease;
+
+    &:hover {
+      border-color: var(--global-theme-color);
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+
+    .landing-project-media {
+      flex: 0 0 110px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      img {
+        max-width: 100%;
+        max-height: 80px;
+        object-fit: contain;
+      }
+    }
+
+    .landing-project-body {
+      h3 {
+        margin: 0 0 0.3rem 0;
+        font-weight: 500;
+        font-size: 1.15rem;
+        color: var(--global-theme-color);
+      }
+
+      p {
+        margin: 0;
+        color: var(--global-text-color);
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .landing-projects .landing-project {
+    flex-direction: column;
+    text-align: center;
+
+    .landing-project-media {
+      flex: 0 0 auto;
+    }
+  }
+}
+
+/* -----------------------------------------------------------------------------
+ * 6. Logo legibility in dark mode
+ *
+ * The project logos are dark artwork on a transparent background, so on the
+ * dark card they almost disappear. Give them a light plate in dark mode only.
+ * -------------------------------------------------------------------------- */
+
+html[data-theme="dark"] {
+  .landing-projects .landing-project .landing-project-media img,
+  .projects .card-img-top {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 6px;
+  }
+}

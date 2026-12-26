@@ -2,7 +2,7 @@
 layout: page
 title: PlantMetWiki
 description: A FAIR knowledge graph for plant metabolic pathways across species
-img:
+img: assets/img/plantmetwiki.png
 importance: 2
 category: resources
 related_publications: true

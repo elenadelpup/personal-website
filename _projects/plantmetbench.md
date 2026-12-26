@@ -2,7 +2,7 @@
 layout: page
 title: PlantMetBench
 description: A multimodal knowledge graph benchmark for biosynthesis prediction
-img:
+img: assets/img/plantmetbench.png
 importance: 3
 category: resources
 related_publications: true

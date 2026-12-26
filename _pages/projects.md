@@ -5,7 +5,6 @@ permalink: /projects/
 description: Open tools and data resources for plant specialized metabolism.
 nav: true
 nav_order: 3
-display_categories: [tools, resources]
 horizontal: false
 ---
 

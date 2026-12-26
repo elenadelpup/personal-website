@@ -2,7 +2,7 @@
 layout: page
 title: plantiSMASH 2.0
 description: Detection, annotation and prioritization of plant biosynthetic gene clusters
-img:
+img: assets/img/plantismash.svg
 importance: 1
 category: tools
 related_publications: true

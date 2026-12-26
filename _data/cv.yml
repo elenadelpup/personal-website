@@ -137,6 +137,12 @@ cv:
         awarder: Metabolomics Society
         summary: Awarded in Prague.
 
+      - title: 4TU.ResearchData FAIR Data Fund
+        date: 2024
+        awarder: 4TU.ResearchData
+        url: https://community.data.4tu.nl/2025/11/04/fair-data-fund-use-case-catalyzing-plant-natural-product-discovery-with-a-community-driven-knowledge-base/
+        summary: "Grant: Catalyzing plant natural product discovery with a community-driven knowledge base."
+
       - title: Forbes Italy 100 Under 30
         date: 2024
         awarder: Forbes Italy
@@ -163,12 +169,6 @@ cv:
           ELIXIR travel award (2026); University Funds Wageningen Travel Award (2026);
           Experimental School of Plant Sciences Travel Award (2026); Metabolomics Society
           Conference, Prague (2025); KNCV Royal Netherlands Chemical Society travel award (2025).
-
-      - title: 4TU.ResearchData FAIR Data Fund
-        date: 2024
-        awarder: 4TU.ResearchData
-        url: https://community.data.4tu.nl/2025/11/04/fair-data-fund-use-case-catalyzing-plant-natural-product-discovery-with-a-community-driven-knowledge-base/
-        summary: "Grant: Catalyzing plant natural product discovery with a community-driven knowledge base."
 
     Service:
       - company: The Good Scientists

@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Peer-reviewed articles and preprints. Preprints are labelled as such.
 nav: true
 nav_order: 2

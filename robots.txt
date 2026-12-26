@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://elenadelpup.com/sitemap.xml
+Sitemap: https://elenadelpup.github.io/personal-website/sitemap.xml

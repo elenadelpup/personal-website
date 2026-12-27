@@ -390,24 +390,108 @@ h2:has(> a[href$="/publications/"]) {
   }
 }
 
-// 12. News list under the intro row
-.news-heading {
-  margin-top: 2rem;
+// 12. News cards
+.news-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin-top: 1.5rem;
 }
 
-.news {
-  .table {
-    margin-bottom: 0;
+.news-card {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+.news-card-media {
+  flex: 0 0 180px;
+  width: 180px;
+  overflow: hidden;
+  border-radius: 6px;
+  background-color: #ffffff;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
   }
 
-  th {
-    font-weight: 500;
-    color: var(--global-text-color-light);
-    white-space: nowrap;
+  // Logos and infographics: show the whole thing rather than cropping it.
+  &.news-card-media-contain img {
+    height: 135px;
+    object-fit: contain;
+    padding: 8px;
+  }
+}
+
+.news-card-media-empty {
+  background-color: transparent !important;
+  height: 135px;
+}
+
+.news-card-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.news-card-date {
+  margin: 0 0 0.2rem 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+}
+
+.news-card-title {
+  margin: 0 0 0.4rem 0;
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.news-card-preview {
+  color: var(--global-text-color);
+
+  p {
+    margin-bottom: 0.5rem;
+  }
+}
+
+.news-card-link {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+// Give logo plates a white backing in dark mode so dark artwork stays visible.
+html[data-theme="dark"] .news-card-media:not(.news-card-media-empty) {
+  background-color: #ffffff;
+}
+
+@media (max-width: 575px) {
+  .news-card {
+    flex-direction: column;
+    gap: 0.9rem;
   }
 
-  td,
-  th {
-    padding-left: 0;
+  .news-card-media-empty {
+    display: none;
+  }
+
+  .news-card-media {
+    flex: 0 0 auto;
+    width: 100%;
+
+    img,
+    &.news-card-media-contain img {
+      height: 180px;
+    }
   }
 }

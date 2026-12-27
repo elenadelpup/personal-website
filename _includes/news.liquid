@@ -1,44 +1,58 @@
-<div class="news">
+{% comment %}
+  LOCAL OVERRIDE of al_folio_core's news.liquid.
+
+  Upstream renders a bare two-column table of dates and one-line text. This
+  renders each item as a card with an optional thumbnail, a title, a short
+  preview and a link to the source. Front matter per item in `_news/`:
+
+    title           shown as the card heading
+    date            sorts the list, newest first
+    date_precision  "month" when the source gives no day, so no day is invented
+    img             optional, path under /assets/img/
+    img_contain     optional, true to letterbox a logo instead of cropping
+    link            optional, the source URL
+    link_text       optional, label for that link (defaults to "Read more")
+
+  The body of the file is the preview text.
+{% endcomment %}
+
+<div class="news news-cards">
   {% if site.news != blank %}
     {% assign news_size = site.news | size %}
-    <div
-      class="table-responsive"
-      {% if include.limit and page.announcements.scrollable and news_size > 3 %}
-        style="max-height: 60vw"
-      {% endif %}
-    >
-      <table class="table table-sm table-borderless">
-        {% assign news = site.news | reverse %}
-        {% if include.limit and page.announcements.limit %}
-          {% assign news_limit = page.announcements.limit %}
+    {% assign news = site.news | sort: 'date' | reverse %}
+    {% if include.limit and page.announcements.limit %}
+      {% assign news_limit = page.announcements.limit %}
+    {% else %}
+      {% assign news_limit = news_size %}
+    {% endif %}
+    {% for item in news limit: news_limit %}
+      <article class="news-card">
+        {% if item.img %}
+          <div class="news-card-media{% if item.img_contain %} news-card-media-contain{% endif %}">
+            <img src="{{ item.img | relative_url }}" alt="{{ item.title }}" loading="lazy" />
+          </div>
         {% else %}
-          {% assign news_limit = news_size %}
+          {% comment %}Hold the column open so items without a picture stay aligned.{% endcomment %}
+          <div class="news-card-media news-card-media-empty" aria-hidden="true"></div>
         {% endif %}
-        {% for item in news limit: news_limit %}
-          <tr>
-            <th scope="row" style="width: 20%">
-              {% comment %}
-                LOCAL OVERRIDE: an item whose source gives no day sets
-                `date_precision: month` in its front matter and renders as
-                "Sep 2026"; everything else shows the exact day.
-              {% endcomment %}
-              {% if item.date_precision == 'month' %}
-                {{ item.date | date: '%b %Y' }}
-              {% else %}
-                {{ item.date | date: '%b %-d, %Y' }}
-              {% endif %}
-            </th>
-            <td>
-              {% if item.inline %}
-                {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
-              {% else %}
-                <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
-              {% endif %}
-            </td>
-          </tr>
-        {% endfor %}
-      </table>
-    </div>
+        <div class="news-card-body">
+          <p class="news-card-date">
+            {% if item.date_precision == 'month' %}
+              {{ item.date | date: '%B %Y' }}
+            {% else %}
+              {{ item.date | date: '%B %-d, %Y' }}
+            {% endif %}
+          </p>
+          <h3 class="news-card-title">{{ item.title }}</h3>
+          <div class="news-card-preview">{{ item.content | emojify }}</div>
+          {% if item.link %}
+            <p class="news-card-link">
+              <a href="{{ item.link }}">{{ item.link_text | default: 'Read more' }}</a>
+            </p>
+          {% endif %}
+        </div>
+      </article>
+    {% endfor %}
   {% else %}
     <p>No news so far...</p>
   {% endif %}

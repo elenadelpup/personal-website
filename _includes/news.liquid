@@ -7,7 +7,8 @@
 
     title           shown as the card heading
     date            sorts the list, newest first
-    date_precision  "month" when the source gives no day, so no day is invented
+    date_precision  "month" or "year" when the source gives no exact day,
+                    so no day is invented
     img             optional, path under /assets/img/
     img_contain     optional, true to letterbox a logo instead of cropping
     link            optional, the source URL
@@ -37,7 +38,9 @@
         {% endif %}
         <div class="news-card-body">
           <p class="news-card-date">
-            {% if item.date_precision == 'month' %}
+            {% if item.date_precision == 'year' %}
+              {{ item.date | date: '%Y' }}
+            {% elsif item.date_precision == 'month' %}
               {{ item.date | date: '%B %Y' }}
             {% else %}
               {{ item.date | date: '%B %-d, %Y' }}

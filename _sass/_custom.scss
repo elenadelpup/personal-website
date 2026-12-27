@@ -234,7 +234,7 @@ html[data-theme="dark"] {
     justify-content: flex-end;
     gap: 0.6rem;
     padding: 0.6rem 0 0.15rem 0;
-    font-size: 1.7rem;
+    font-size: 2.15rem;
     line-height: 1;
 
     a {
@@ -258,7 +258,7 @@ html[data-theme="dark"] {
 @media (max-width: 575px) {
   .site-social-bar .site-social-bar-inner {
     justify-content: center;
-    font-size: 1.5rem;
+    font-size: 1.85rem;
   }
 }
 
@@ -331,5 +331,35 @@ h2:has(> a[href$="/publications/"]) {
   .book-feature img {
     flex: 0 0 auto;
     width: 170px;
+  }
+}
+
+// 11. Landing page: keep the photo and the intro as two clean columns.
+// The theme floats the profile right and lets ALL page content wrap around it,
+// which left "Biography" beside the photo with a ragged part-width first
+// paragraph. Only the intro and Highlights share the row with the photo now;
+// everything from Biography down starts full width, below the photo.
+.post > article {
+  .profile.float-right {
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  #biography {
+    clear: both;
+    padding-top: 0.75rem;
+  }
+
+  .landing-projects,
+  .book-feature {
+    clear: both;
+  }
+}
+
+// On narrow screens the theme already stacks the profile, so the clears are
+// harmless, but drop the side margin that only makes sense beside text.
+@media (max-width: 575px) {
+  .post > article .profile.float-right {
+    margin-left: 0;
   }
 }

@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD researcher in Bioinformatics, <a href="https://www.wur.nl/en/research-results/chair-groups/plant-sciences/bioinformatics.htm">Wageningen University &amp; Research</a>. Currently visiting the Zamboni Lab, ETH Zurich.
+subtitle: PhD researcher in Bioinformatics, <a href="https://www.wur.nl/en/research-results/chair-groups/plant-sciences/bioinformatics.htm">Wageningen University &amp; Research</a>.
 
 profile:
   align: right

@@ -2,6 +2,7 @@
 # Built from the Overleaf CV (CV_DelPup), read-only.
 # Deliberately omitted, because the repo and site are public:
 #   - phone number
+#   - email address (hidden from the CV page at her request)
 #   - home/street address, postal code
 #   - date of birth
 #   - referees and their contact details (the References section is removed)
@@ -10,7 +11,8 @@
 cv:
   name: Elena Del Pup
   label: PhD Researcher in Bioinformatics
-  email: elenadelpup@gmail.com
+  # email: hidden on purpose, at Elena's request. The address is still
+  # reachable through the envelope icon in the site header (_data/socials.yml).
   location: Wageningen, the Netherlands
   image: ""
   summary: >-

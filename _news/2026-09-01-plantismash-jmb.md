@@ -4,6 +4,7 @@ layout: post
 # so this uses the first of the month and the site renders month and year only.
 title: plantiSMASH 2.0 published in the Journal of Molecular Biology
 date: 2026-09-01
+date_precision: month
 inline: true
 related_posts: false
 ---

@@ -44,16 +44,6 @@ layout: default
       top-level elements are direct children of <article> and CSS grid can
       put the photo in its own column (see .post > article in _custom.scss).
     {% endcomment %}
-    {% comment %}
-      LOCAL OVERRIDE: News renders ABOVE the page content, so it sits just
-      under the intro row rather than below the projects. The heading is plain
-      text because this site publishes no /news/ index page to link to.
-    {% endcomment %}
-    {% if page.announcements and page.announcements.enabled %}
-      <h2 class="news-heading">News</h2>
-      {% include news.liquid limit=true %}
-    {% endif %}
-
     {{ content }}
 
     <!-- Latest posts -->

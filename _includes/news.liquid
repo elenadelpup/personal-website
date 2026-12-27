@@ -17,8 +17,16 @@
         {% for item in news limit: news_limit %}
           <tr>
             <th scope="row" style="width: 20%">
-              {{ item.date | date: '%b %Y' -}}
-              {% comment %}LOCAL OVERRIDE: month and year, not a day{% endcomment %}
+              {% comment %}
+                LOCAL OVERRIDE: an item whose source gives no day sets
+                `date_precision: month` in its front matter and renders as
+                "Sep 2026"; everything else shows the exact day.
+              {% endcomment %}
+              {% if item.date_precision == 'month' %}
+                {{ item.date | date: '%b %Y' }}
+              {% else %}
+                {{ item.date | date: '%b %-d, %Y' }}
+              {% endif %}
             </th>
             <td>
               {% if item.inline %}

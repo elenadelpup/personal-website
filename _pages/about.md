@@ -63,3 +63,26 @@ Her PhD work builds computational tools for this discovery. She built [plantiSMA
     </a>
   {% endfor %}
 </div>
+
+<div class="book-feature">
+  <h2>Book chapter</h2>
+  <div class="book-feature-inner">
+    <img src="{{ '/assets/img/book_cover.jpg' | relative_url }}" alt="Cover of La scienza al femminile: storie e testimonianze" loading="lazy" />
+    <div class="book-feature-body">
+      <p>
+        I contributed a chapter to <em>La scienza al femminile: storie e testimonianze</em>, edited by Maria Pia Abbracchio and Giacomo Lorenzini
+        (FrancoAngeli, 2025, <em>La società / Saggi e studi</em>, 198 pp., ISBN 978-88-351-6383-1). The book collects essays and first-hand accounts on
+        women in science, from the pioneers of a field to researchers working in it today.
+      </p>
+      <p>
+        My chapter is <em>Il volontariato giovanile nella scienza: un antidoto contro gli stereotipi</em> — "Youth volunteering in science: an antidote
+        to stereotypes".
+        <!-- TODO (Elena): two or three sentences in English on what the chapter argues. I have only the title, and I will not invent the content. -->
+      </p>
+      <p class="book-feature-links">
+        <a href="https://www.francoangeli.it/Libro/La-Scienza-al-femminile-Storie-e-testimonianze?Id=29627">Publisher</a>
+        <a href="https://www.amazon.it/scienza-femminile-Storie-testimonianze/dp/8835163838">Amazon.it</a>
+      </p>
+    </div>
+  </div>
+</div>

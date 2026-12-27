@@ -290,3 +290,46 @@ html[data-theme="dark"] {
 h2:has(> a[href$="/publications/"]) {
   text-transform: capitalize;
 }
+
+// 10. Book chapter feature on the landing page
+.book-feature {
+  margin-top: 2.5rem;
+
+  h2 {
+    font-weight: 500;
+  }
+
+  .book-feature-inner {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+
+  img {
+    flex: 0 0 150px;
+    width: 150px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.18);
+  }
+
+  .book-feature-body p {
+    margin-bottom: 0.75rem;
+  }
+
+  .book-feature-links a {
+    margin-right: 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .book-feature .book-feature-inner {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .book-feature img {
+    flex: 0 0 auto;
+    width: 170px;
+  }
+}

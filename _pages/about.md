@@ -32,9 +32,17 @@ I'm Elena Del Pup, a computational biologist working on how plants make their sp
 <div class="highlights">
   <h2>Highlights</h2>
   <ul>
-    <li><strong>Best Student Talk</strong>, Metabolomics Society Conference (2025)</li>
-    <li><strong>4TU.ResearchData FAIR Data Fund</strong> grant (2024)</li>
-    <li><strong>Forbes Italy 100 Under 30</strong> (2024)</li>
+    <li>
+      <a href="https://metabolomicssociety.org/awards/student-awards/"><strong>Best Student Talk</strong></a>, Metabolomics Society Conference (2025)
+    </li>
+    <li>
+      <a
+        href="https://community.data.4tu.nl/2025/11/04/fair-data-fund-use-case-catalyzing-plant-natural-product-discovery-with-a-community-driven-knowledge-base/"
+        ><strong>4TU.ResearchData FAIR Data Fund</strong></a
+      >
+      grant (2024)
+    </li>
+    <li><a href="https://forbes.it/classifiche-forbes/under-30/under-30-2024-social-impact/"><strong>Forbes Italy 100 Under 30</strong></a> (2024)</li>
   </ul>
 </div>
 

@@ -29,9 +29,6 @@ latest_posts:
 
 I'm Elena Del Pup, a computational biologist working on how plants make their specialized metabolites. I build open tools and data resources that connect genomes, multi-omics data and biochemical knowledge, including [plantiSMASH 2.0]({{ '/projects/plantismash/' | relative_url }}), the [PlantMetWiki]({{ '/projects/plantmetwiki/' | relative_url }}) knowledge graph and the [PlantMetBench]({{ '/projects/plantmetbench/' | relative_url }}) benchmark.
 
-<div class="contact-icons contact-icons-inline">{% social_links %}</div>
-<p class="contact-note-inline">{{ site.contact_note }}</p>
-
 <div class="highlights">
   <h2>Highlights</h2>
   <ul>

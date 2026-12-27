@@ -223,24 +223,43 @@ html[data-theme="dark"] {
  * 8. Homepage highlights and inline contact icons
  * -------------------------------------------------------------------------- */
 
-.contact-icons-inline {
-  margin: 1.25rem 0 0.25rem 0;
-  font-size: 1.6rem;
+// Social icon row, right-aligned directly under the nav bar on every page.
+// Markup lives in the local _includes/header.liquid override.
+.site-social-bar {
+  background-color: var(--global-bg-color);
 
-  a {
-    color: var(--global-text-color);
-    padding-right: 0.5rem;
+  .site-social-bar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.6rem;
+    padding: 0.5rem 0 0.1rem 0;
+    font-size: 1.25rem;
+    line-height: 1;
 
-    &:hover {
-      color: var(--global-theme-color);
+    a {
+      color: var(--global-text-color-light);
+
+      &:hover {
+        color: var(--global-theme-color);
+      }
+    }
+
+    // jekyll-socials wraps each icon in its own <a>; kill any inherited spacing
+    // so the flex `gap` is the single source of truth.
+    a,
+    i {
+      padding: 0;
+      margin: 0;
     }
   }
 }
 
-.contact-note-inline {
-  margin: 0 0 0.5rem 0;
-  font-size: 0.85rem;
-  color: var(--global-text-color-light);
+@media (max-width: 575px) {
+  .site-social-bar .site-social-bar-inner {
+    justify-content: center;
+    font-size: 1.15rem;
+  }
 }
 
 .highlights {

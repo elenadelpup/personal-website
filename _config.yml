@@ -6,8 +6,7 @@ title: Elena Del Pup # the website title (if blank, full name will be used inste
 first_name: Elena
 middle_name:
 last_name: Del Pup
-contact_note: >
-  Email is the best way to reach me.
+contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Computational biologist working on plant specialized metabolism. PhD researcher at Wageningen University & Research.
 footer_text: >

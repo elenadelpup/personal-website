@@ -341,7 +341,7 @@ h2:has(> a[href$="/publications/"]) {
 // can be laid out as a real two-column grid instead.
 .post > article {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
+  grid-template-columns: minmax(0, 1fr) 255px;
   column-gap: 2.5rem;
   align-items: start;
 
@@ -351,25 +351,26 @@ h2:has(> a[href$="/publications/"]) {
     min-width: 0;
   }
 
-  // ...except the photo, which holds the right column for the first two rows,
-  // and the intro and Highlights, which stack in the left column beside it.
+  // ...except the photo, which takes the right column of the first row, and
+  // the intro block (intro paragraph + Highlights), which takes the left.
   > .profile {
     grid-column: 2;
-    grid-row: 1 / span 2;
+    grid-row: 1;
     float: none !important;
     width: auto;
     margin: 0;
   }
 
+  // The intro and Highlights share ONE cell. Two cells with the photo
+  // spanning both rows made the browser push the photo's leftover height
+  // into the gap between them.
   > .intro-col {
     grid-column: 1;
     grid-row: 1;
   }
 
-  > .highlights {
-    grid-column: 1;
-    grid-row: 2;
-    margin-top: 1.25rem;
+  > .intro-col .highlights {
+    margin-top: 1.5rem;
   }
 
   > .intro-col p:last-child {

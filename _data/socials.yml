@@ -8,17 +8,16 @@ orcid_id: 0000-0002-9472-918X # ORCID iD
 scholar_userid: -oHM1cgAAAAJ # your Google Scholar ID
 github_username: elenadelpup # your GitHub username
 linkedin_username: elena-del-pup-840805164 # your LinkedIn username
+youtube_id: elenadelpup # youtube.com/@elenadelpup (channel UC4FjKKKO8Z17_68eP3jSsJQ)
 
 # ---------------------------------------------------------------------------
-# TODO (Elena): the four below are commented out because I do not have the
+# TODO (Elena): the three below are commented out because I do not have the
 # handles and will not guess them. Uncomment and fill in the real values.
 #
 # bluesky_url expects a FULL url, e.g. https://bsky.app/profile/yourhandle
-# youtube_id expects the handle WITHOUT the @, e.g. elenadelpup
 # ---------------------------------------------------------------------------
 
 # bluesky_url: https://bsky.app/profile/TODO
-# youtube_id: TODO
 
 # Goodreads and Substack are not built into the jekyll-socials plugin, so they
 # are wired as custom entries. Uncomment once the URLs are confirmed.

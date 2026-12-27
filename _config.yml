@@ -190,7 +190,9 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    # false: every news item is inline, so no per-item pages are needed
+    # and none would be linked from anywhere.
+    output: false
   projects:
     output: true
 

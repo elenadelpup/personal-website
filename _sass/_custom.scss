@@ -389,3 +389,25 @@ h2:has(> a[href$="/publications/"]) {
     }
   }
 }
+
+// 12. News list under the intro row
+.news-heading {
+  margin-top: 2rem;
+}
+
+.news {
+  .table {
+    margin-bottom: 0;
+  }
+
+  th {
+    font-weight: 500;
+    color: var(--global-text-color-light);
+    white-space: nowrap;
+  }
+
+  td,
+  th {
+    padding-left: 0;
+  }
+}

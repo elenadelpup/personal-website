@@ -38,7 +38,13 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    {% comment %}
+      LOCAL OVERRIDE: upstream wraps content in <div class="clearfix"> so it
+      flows around the floated profile photo. Unwrapped here so that the
+      top-level elements are direct children of <article> and CSS grid can
+      put the photo in its own column (see .post > article in _custom.scss).
+    {% endcomment %}
+    {{ content }}
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}

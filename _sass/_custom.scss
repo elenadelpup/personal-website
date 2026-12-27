@@ -334,32 +334,57 @@ h2:has(> a[href$="/publications/"]) {
   }
 }
 
-// 11. Landing page: keep the photo and the intro as two clean columns.
-// The theme floats the profile right and lets ALL page content wrap around it,
-// which left "Biography" beside the photo with a ragged part-width first
-// paragraph. Only the intro and Highlights share the row with the photo now;
-// everything from Biography down starts full width, below the photo.
+// 11. Landing page: the photo gets its own column; nothing wraps around it.
+// The theme floats the profile right inside a .clearfix wrapper, so every
+// paragraph flowed around the photo and broke at ragged widths. The local
+// _layouts/about.liquid override drops that wrapper, so <article>'s children
+// can be laid out as a real two-column grid instead.
 .post > article {
-  .profile.float-right {
-    margin-left: 2rem;
-    margin-bottom: 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  column-gap: 2.5rem;
+  align-items: start;
+
+  // Everything spans the full width by default...
+  > * {
+    grid-column: 1 / -1;
+    min-width: 0;
   }
 
-  #biography {
-    clear: both;
-    padding-top: 0.75rem;
+  // ...except the photo, which holds the right column for the first two rows,
+  // and the intro and Highlights, which stack in the left column beside it.
+  > .profile {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    float: none !important;
+    width: auto;
+    margin: 0;
   }
 
-  .landing-projects,
-  .book-feature {
-    clear: both;
+  > .intro-col {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  > .highlights {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 1.25rem;
+  }
+
+  > .intro-col p:last-child {
+    margin-bottom: 0;
   }
 }
 
-// On narrow screens the theme already stacks the profile, so the clears are
-// harmless, but drop the side margin that only makes sense beside text.
-@media (max-width: 575px) {
-  .post > article .profile.float-right {
-    margin-left: 0;
+// Below the theme's profile breakpoint, stack: photo first, then the text.
+@media (max-width: 767px) {
+  .post > article {
+    display: block;
+
+    > .profile {
+      width: 100%;
+      margin-bottom: 1.5rem;
+    }
   }
 }

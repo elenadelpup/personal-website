@@ -31,9 +31,10 @@ Commit and push. The list rebuilds itself, newest first.
 
 ## Taking an item from LinkedIn
 
-Copy the post's URL from the post's "..." menu → _Copy link to post_, and use it
-as the link in the body. Write your own one-line summary rather than pasting the
-whole post.
+Copy the post's URL from the post's "..." menu → _Copy link to post_, and put it
+in `link`. Write your own one- or two-sentence summary rather than pasting the
+whole post. For the picture, save the image from the post into
+`assets/img/news/` and point `img` at it.
 
 LinkedIn cannot be made to update this page automatically: there is no public
 feed or API for a profile's posts. Individual posts _can_ be embedded as an

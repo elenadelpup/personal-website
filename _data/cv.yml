@@ -70,6 +70,15 @@ cv:
         score: "110/110 cum laude"
 
     Research Experience:
+      - company: ETH Zurich, Institute of Molecular Systems Biology
+        position: Visiting PhD Student
+        location: Zurich, Switzerland
+        start_date: 2026-09
+        end_date: 2026-11
+        summary: >-
+          Three-month visit to Nicola Zamboni's lab, linking metabolomics to predicted
+          pathways to prioritise candidates for experimental validation.
+
       - company: Haas Business School, UC Berkeley
         position: Visiting Student
         location: Berkeley, United States
